@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sina Raoufi</title>
+<meta name="description" content="MSc student in Computer Science at University of Bonn, working on computer vision and video generation models.">
+<meta property="og:title" content="Sina Raoufi">
+<meta property="og:description" content="MSc student in Computer Science at University of Bonn, working on computer vision and video generation models.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sinaraoufi.github.io/">
+<meta property="og:image" content="https://sinaraoufi.github.io/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+// Start in light mode unless the visitor has chosen dark before.
+let theme;
+try { theme = localStorage.getItem('theme'); } catch {}
+document.documentElement.dataset.theme = theme || 'light';
+</script>
+<link rel="icon" href="images/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/icon-phone.png">
+<link rel="preload" href="fonts/bangers.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+<header class="top">
+  <a class="name" href="#">Sina Raoufi</a>
+  <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="30" height="24" aria-hidden="true"><path d="M2 3h26M2 12h26M2 21h26" stroke="currentColor" stroke-width="4"/></svg></button>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#news">News</a>
+    <a href="#publications">Publications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="theme" type="button" aria-label="Dark mode" aria-pressed="false">
+    <svg class="moon" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.500 14.500A9 9 0 0 1 9.500 3.500a9 9 0 1 0 11 11z" fill="currentColor"/></svg>
+    <svg class="sun" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="currentColor"/><path d="M12 1.500v3M12 19.500v3M1.500 12h3M19.500 12h3M4.600 4.600l2.100 2.100M17.300 17.300l2.100 2.100M4.600 19.400l2.100-2.100M17.300 6.700l2.100-2.100" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/></svg>
+  </button>
+</header>
+
+<main>
+<h1 class="hidden">Sina Raoufi</h1>
+<!-- Cover, hidden for now. To show it again, delete this line and the closing line below it.
+<div class="hero panel" aria-hidden="true">
+  <svg class="wide" viewBox="0 0 1350 620"><path d="M1120 138 1058 178 1148 154Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="1205" cy="100" rx="126" ry="68" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M1126 132 1146 146" stroke="#fff" stroke-width="13"/>
+<text text-anchor="middle" font-size="28" fill="#111"><tspan x="1205" y="95">What don't we</tspan><tspan x="1205" y="127">know yet?</tspan></text>
+<g transform="rotate(-4 380 300)"><text x="62" y="250" font-family="Bangers" font-size="232" letter-spacing="4" fill="#111" stroke="#111" stroke-width="20" stroke-linejoin="round" paint-order="stroke">SINA</text><text x="50" y="238" font-family="Bangers" font-size="232" letter-spacing="4" fill="#e8292f" stroke="#111" stroke-width="16" stroke-linejoin="round" paint-order="stroke">SINA</text><text x="62" y="460" font-family="Bangers" font-size="232" letter-spacing="4" fill="#111" stroke="#111" stroke-width="20" stroke-linejoin="round" paint-order="stroke">RAOUFI</text><text x="50" y="448" font-family="Bangers" font-size="232" letter-spacing="4" fill="#e8292f" stroke="#111" stroke-width="16" stroke-linejoin="round" paint-order="stroke">RAOUFI</text></g></svg>
+  <svg class="phone" viewBox="0 0 348 314"><ellipse cx="84" cy="152" rx="74" ry="40" fill="#fff" stroke="#111" stroke-width="3.5"/><path d="M155 142 199 158 149 170" fill="#fff" stroke="#111" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text text-anchor="middle" font-size="18"><tspan x="84" y="149">What don't we</tspan><tspan x="84" y="170">know yet?</tspan></text><g transform="rotate(-3 174 60)"><text x="179" y="77" text-anchor="middle" font-family="Bangers" font-size="70" letter-spacing="1" fill="#111" stroke="#111" stroke-width="9" stroke-linejoin="round" paint-order="stroke">SINA RAOUFI</text><text x="174" y="72" text-anchor="middle" font-family="Bangers" font-size="70" letter-spacing="1" fill="#e8292f" stroke="#111" stroke-width="7" stroke-linejoin="round" paint-order="stroke">SINA RAOUFI</text></g></svg>
+</div>
+-->
+
+<section class="about" id="about" aria-label="About">
+  <div class="photo panel"><img src="images/sina-raoufi.webp" width="960" height="1061" alt="Portrait of Sina Raoufi"></div>
+  <div class="say panel">
+    <div class="bubble panel">
+      <svg viewBox="0 0 110 70" aria-hidden="true"><path d="M108 8 4 44l104 18" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/></svg>
+      <svg class="down" viewBox="0 0 44 28" aria-hidden="true"><path d="M3 2 12 25 36 2" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round"/></svg>
+      <p>Hi, I'm Sina Raoufi, currently pursuing an MSc in Computer Science at <mark>University of Bonn</mark> and working as a Research Assistant in <mark>Computer Vision Group UniBonn</mark> led by <a href="https://scholar.google.com/citations?user=1CLaPMEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Prof. Jürgen Gall</a>. My research interests lie in Computer Vision, with a particular focus on video generation models.</p>
+    </div>
+    <div class="links">
+      <a href="https://scholar.google.com/citations?user=f0iw8XsAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769 0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" fill="currentColor"/></svg>Google Scholar</a>
+      <a href="https://www.linkedin.com/in/sinaraoufi/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="currentColor"/></svg>LinkedIn</a>
+      <a href="https://github.com/SinaRaoufi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.1 3.3 9.4 7.9 10.900.6.1.8-.2.8-.6v-2.100c-3.200.7-3.900-1.400-3.900-1.400-.5-1.300-1.300-1.700-1.300-1.700-1-.7.1-.7.1-.7 1.200.1 1.800 1.200 1.800 1.200 1 1.800 2.700 1.300 3.400 1 .1-.8.4-1.300.7-1.600-2.600-.3-5.200-1.300-5.200-5.700 0-1.300.4-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 0 1 5.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.7.8 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.4.8 1.100.8 2.100v3.200c0 .3.2.7.8.6A11.500 11.500 0 0 0 23.500 12C23.500 5.650 18.350.5 12 .5z" fill="currentColor"/></svg>GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section id="news">
+  <h2>News</h2>
+  <!-- To add news, copy one <li> line, paste it at the top and change the text. -->
+  <ul class="news panel" id="news-list">
+    <li><time datetime="2026-10">November 2026</time><span>New preprint on arXiv, "MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control"</span></li>
+    <li><time datetime="2026-09">September 2026</time><span>New preprint on arXiv, "Generative Uncertainty as a Self-supervised Signal for Semantic Similarity Learning"</span></li>
+    <li><time datetime="2025-10">October 2025</time><span>I joined Computer Vision Group UniBonn Lab as a Student Research Assistant at University of Bonn.</span></li>
+    <li><time datetime="2025-04">April 2025</time><span>I have started my MSc degree program of Computer Science at University of Bonn.</span></li>
+    <li><time datetime="2024-10">October 2024</time><span>Our CDAN paper is Accepted to DSP Journal! 🥂</span></li>
+    <li><time datetime="2024-03">March 2024</time><span>Graduated from Bu-Ali Sina University with a Bachelor's in Computer Engineering! 🎓</span></li>
+    <li><time datetime="2024-02">February 2024</time><span>Our Paper on Detection and Grading Diabetic Retinopathy is Accepted to BSPC Journal! 🥂</span></li>
+  </ul>
+  <button type="button" class="more" aria-expanded="false" aria-controls="news-list" hidden>Show more</button>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <!-- To add a paper, copy one whole <li>...</li> block, paste it at the top and change the text, links and images.
+       The comic of the top paper opens by itself. The others open with their Comic button. -->
+  <ol class="papers panel">
+    <li>
+      <div class="facts">
+        <div>
+          <h3>MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control</h3>
+          <p>Sina Mokhtarzadeh Azar*, Enrico Pallotta*, <strong>Sina Raoufi</strong>, Lars Doorenbos, Serdar Ozsoy, Umar Iqbal, Juergen Gall (* equal contribution)</p>
+          <p>arXiv preprint, November 2026</p>
+        </div>
+        <div class="get">
+          <a href="https://arxiv.org/abs/2611.38893" target="_blank" rel="noopener">arXiv</a>
+          <button type="button" class="bib" aria-expanded="false" aria-controls="bib-2611-38893">BibTeX</button>
+          <button type="button" class="comic" aria-expanded="true">Hide comic</button>
+        </div>
+      </div>
+      <div class="cite" id="bib-2611-38893" hidden>
+        <button type="button" class="copy">Copy</button>
+        <pre>@misc{azar2026multicontrol,
+  title = {MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control},
+  author = {Sina Mokhtarzadeh Azar and Enrico Pallotta and Sina Raoufi and Lars Doorenbos and Serdar Ozsoy and Umar Iqbal and Juergen Gall},
+  year = {2026},
+  eprint = {2611.38893},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2611.38893}
+}</pre>
+      </div>
+      <div class="story" role="group" aria-label="This paper as a comic">
+        <div class="pane" style="--w:polygon(0% 0%,32.5% 0%,25.5% 100%,0% 100%);--t:polygon(0% 0%,100% 0%,100% 27%,0% 32%);--wi:0% 67.5% 0% 0%;--ti:0% 0% 68% 0%"><div><img src="images/story/one-view.webp" alt="A room seen through one person's eyes" loading="lazy"></div></div>
+        <div class="pane mid" style="--w:polygon(34% 0%,68.2% 0%,75.2% 100%,27% 100%);--t:polygon(0% 33.7%,100% 28.7%,100% 71.8%,0% 66.8%);--wi:0% 24.8% 0% 27%;--ti:28.7% 0% 28.2% 0%"><div><svg class="method" viewBox="0 0 610 300" role="img" aria-label="Two agents with 3D poses and one observer each have a view, and the views are connected"><path d="M14 6h132v84h-132z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M28 18h104v60h-104z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M40 48Q80 12 120 48 80 84 40 48Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="80" cy="48" r="13"/><path d="M80 124V104M71 112l9-9 9 9" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M239 6h132v84h-132z" fill="#e8292f" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M253 18h104v60h-104z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M265 48Q305 12 345 48 305 84 265 48Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="305" cy="48" r="13"/><path d="M305 124V104M296 112l9-9 9 9" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M464 6h132v84h-132z" fill="#35a853" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M478 18h104v60h-104z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M490 48Q530 12 570 48 530 84 490 48Z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="530" cy="48" r="13"/><path d="M530 124V104M521 112l9-9 9 9" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M158 48H227M168 38l-10 10 10 10M217 38l10 10-10 10" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M383 48H452M393 38l-10 10 10 10M442 38l10 10-10 10" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(80 152) scale(1 1)"><path d="M-9 24Q-36 62-52 106-36 100-26 110-10 102 4 108L10 24Z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 22L0 74M-34 64L-24 42L0 22L24 40L42 22M-34 142L-18 106L0 74L18 104L22 143" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle r="17" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><g fill="#fff" stroke="#111" stroke-width="2.500"><circle cx="0" cy="74" r="4.500"/><circle cx="-24" cy="42" r="4.500"/><circle cx="-34" cy="64" r="4.500"/><circle cx="24" cy="40" r="4.500"/><circle cx="42" cy="22" r="4.500"/><circle cx="-18" cy="106" r="4.500"/><circle cx="-34" cy="142" r="4.500"/><circle cx="18" cy="104" r="4.500"/><circle cx="22" cy="143" r="4.500"/></g></g><g transform="translate(305 152) scale(1 1)"><path d="M-9 24Q-36 62-52 106-36 100-26 110-10 102 4 108L10 24Z" fill="#e8292f" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 22L0 74M-36 0L-30 30L0 22L30 30L36 0M-22 143L-18 108L0 74L18 108L22 143" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><circle r="17" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><g fill="#fff" stroke="#111" stroke-width="2.500"><circle cx="0" cy="74" r="4.500"/><circle cx="-30" cy="30" r="4.500"/><circle cx="-36" cy="0" r="4.500"/><circle cx="30" cy="30" r="4.500"/><circle cx="36" cy="0" r="4.500"/><circle cx="-18" cy="108" r="4.500"/><circle cx="-22" cy="143" r="4.500"/><circle cx="18" cy="108" r="4.500"/><circle cx="22" cy="143" r="4.500"/></g></g><path d="M534 186 462 146M534 186 462 226M534 186 490 160M534 186 490 240" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M462 146 490 160V240L462 226Z" fill="#35a853" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="548" cy="186" r="24" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg></div></div>
+        <div class="pane" style="--w:polygon(69.7% 0%,100% 0%,100% 31.3%,71.9% 31.3%);--t:polygon(0% 68.5%,31% 70%,31% 100%,0% 100%);--wi:0% 0% 68.7% 69.7%;--ti:68.5% 69% 0% 0%"><div><img src="images/story/view-1.webp" alt="The same room seen by person 1" loading="lazy"></div></div>
+        <div class="pane" style="--w:polygon(72.1% 34.3%,100% 34.3%,100% 65.7%,74.3% 65.7%);--t:polygon(34.5% 70.2%,65.5% 71.8%,65.5% 100%,34.5% 100%);--wi:34.3% 0% 34.3% 72.1%;--ti:70.2% 34.5% 0% 34.5%"><div><img src="images/story/view-2.webp" alt="The same room seen by person 2" loading="lazy"></div></div>
+        <div class="pane" style="--w:polygon(74.5% 68.7%,100% 68.7%,100% 100%,76.7% 100%);--t:polygon(69% 72%,100% 73.5%,100% 100%,69% 100%);--wi:68.7% 0% 0% 74.5%;--ti:72% 0% 0% 69%"><div><img src="images/story/view-3.webp" alt="The same room seen by person 3" loading="lazy"></div></div>
+        <svg class="wide-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 32.5,0 25.5,100 0,100"/><polygon points="34,0 68.2,0 75.2,100 27,100"/><polygon points="69.7,0 100,0 100,31.3 71.9,31.3"/><polygon points="72.1,34.3 100,34.3 100,65.7 74.3,65.7"/><polygon points="74.5,68.7 100,68.7 100,100 76.7,100"/></svg>
+        <svg class="tall-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 100,0 100,27 0,32"/><polygon points="0,33.7 100,28.7 100,71.8 0,66.8"/><polygon points="0,68.5 31,70 31,100 0,100"/><polygon points="34.5,70.2 65.5,71.8 65.5,100 34.5,100"/><polygon points="69,72 100,73.5 100,100 69,100"/></svg>
+        <svg class="shout" viewBox="0 0 520 150" role="img" aria-label="MultiControl!"><text x="260" y="112" font-size="84">MultiControl!</text></svg>
+        <p class="first">People rarely act alone, but most video world models follow one person.</p>
+        <p class="how">Two agents follow 3D poses, one observes. All views are linked.</p>
+        <p class="last">One shared world!</p>
+      </div>
+    </li>
+    <li>
+      <div class="facts">
+        <div>
+          <h3>Generative Uncertainty as a Self-supervised Signal for Semantic Similarity Learning</h3>
+          <p>Enrico Pallotta*, <strong>Sina Raoufi</strong>*, Lars Doorenbos, Gianni Franchi, Juergen Gall</p>
+          <p>arXiv preprint, September 2026</p>
+        </div>
+        <div class="get">
+          <a href="https://arxiv.org/abs/2609.35341" target="_blank" rel="noopener">arXiv</a>
+          <button type="button" class="bib" aria-expanded="false" aria-controls="bib-2609-35341">BibTeX</button>
+          <button type="button" class="comic" aria-expanded="true">Hide comic</button>
+        </div>
+      </div>
+      <div class="cite" id="bib-2609-35341" hidden>
+        <button type="button" class="copy">Copy</button>
+        <pre>@misc{pallotta2026generative,
+  title = {Generative Uncertainty as a Self-supervised Signal for Semantic Similarity Learning},
+  author = {Enrico Pallotta and Sina Raoufi and Lars Doorenbos and Gianni Franchi and Juergen Gall},
+  year = {2026},
+  eprint = {2609.35341},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2609.35341}
+}</pre>
+      </div>
+      <div class="story" role="group" aria-label="This paper as a comic">
+        <div class="pane" style="--w:polygon(0% 0%,32.5% 0%,25.5% 100%,0% 100%);--t:polygon(0% 0%,100% 0%,100% 27%,0% 32%);--wi:0% 67.5% 0% 0%;--ti:0% 0% 68% 0%"><div><div class="signal"><div><b>Low uncertainty</b><img src="images/story/same-1.webp" alt="" loading="lazy"><img src="images/story/same-2.webp" alt="" loading="lazy"></div><div><b>High uncertainty</b><img src="images/story/diff-1.webp" alt="" loading="lazy"><img src="images/story/diff-2.webp" alt="" loading="lazy"></div></div></div></div>
+        <div class="pane mid" style="--w:polygon(34% 0%,68.2% 0%,75.2% 100%,27% 100%);--t:polygon(0% 33.7%,100% 28.7%,100% 71.8%,0% 66.8%);--wi:0% 24.8% 0% 27%;--ti:28.7% 0% 28.2% 0%"><div><svg class="method" viewBox="0 0 610 300" role="img" aria-label="A hero puts a mask on the embedding that the video encoder makes"><path d="M4 12h116v78H4z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><image href="images/story/same-1.webp" x="12" y="24" width="100" height="54" preserveAspectRatio="xMidYMid slice"/><path d="M16 18h92M16 84h92" stroke="#fff" stroke-width="5" stroke-dasharray="7 8"/><path d="M126 51h22M140 42l10 9-10 9M284 51h22M298 42l10 9-10 9" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M160 4 276 24V78L160 98z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="217" y="60" font-size="27">Encoder</text><path d="M322 14h35v74h-35z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M357 14h35v74h-35z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M367 40l15 22m0-22l-15 22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M392 14h35v74h-35z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M427 14h35v74h-35z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M462 14h35v74h-35z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M472 40l15 22m0-22l-15 22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M497 14h35v74h-35z" fill="#111" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M507 40l15 22m0-22l-15 22" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="M532 14h35v74h-35z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M567 14h35v74h-35z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><g transform="translate(858 59) scale(-.53 .53)"><path d="M984 360 976 436 954 452H1003L1010 372 1022 452H1070L1046 436 1042 360Z" fill="#1763c6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M980 246 916 142" stroke="#111" stroke-width="36" stroke-linecap="round"/><path d="M980 246 916 142" stroke="#1763c6" stroke-width="26" stroke-linecap="round"/>
+<circle cx="914" cy="138" r="17" fill="#ffd31a" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M966 236Q1010 206 1054 236C1066 292 1094 342 1160 374 1128 388 1108 378 1088 396 1062 386 1046 406 1020 394 1000 406 984 396 960 402 956 340 956 290 966 236Z" fill="#e8292f" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1040 244C1050 310 1072 356 1106 382M990 330C988 356 986 376 984 392M1024 340C1030 362 1038 380 1046 392" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1008 276Q992 264 974 272V304Q992 298 1008 308 1024 298 1042 304V272Q1024 264 1008 276ZV308" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1010 146c24 0 33 18 31 40-2 24-13 38-31 38s-29-14-31-38c-2-22 7-40 31-40z" fill="#111"/><path d="M1024 158q10 10 8 28" fill="none" stroke="#2f86e6" stroke-width="5" stroke-linecap="round"/>
+</g></svg></div></div>
+        <div class="pane" style="--w:polygon(69.7% 0%,100% 0%,100% 100%,76.7% 100%);--t:polygon(0% 68.5%,100% 73.5%,100% 100%,0% 100%);--wi:0% 0% 0% 69.7%;--ti:68.5% 0% 0% 0%"><div><ul class="tasks"><li>Human alignment</li><li>OOD detection</li><li>Video retrieval</li></ul></div></div>
+        <svg class="wide-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 32.5,0 25.5,100 0,100"/><polygon points="34,0 68.2,0 75.2,100 27,100"/><polygon points="69.7,0 100,0 100,100 76.7,100"/></svg>
+        <svg class="tall-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 100,0 100,27 0,32"/><polygon points="0,33.7 100,28.7 100,71.8 0,66.8"/><polygon points="0,68.5 100,73.5 100,100 0,100"/></svg>
+        <svg class="shout" viewBox="0 0 520 150" role="img" aria-label="The mask!"><text x="260" y="112" font-size="104">The mask!</text></svg>
+        <p class="first">Can generative uncertainty teach a model which videos are similar?</p>
+        <p class="how">We learn a mask and apply it to the video encoder's embeddings.</p>
+        <p class="last">Better embeddings improve video similarity tasks!</p>
+      </div>
+    </li>
+    <li>
+      <div class="facts">
+        <div>
+          <h3>CDAN: Convolutional Dense Attention-guided Network for Low-light Image Enhancement</h3>
+          <p>Hossein Shakibania*, <strong>Sina Raoufi</strong>*, Hassan Khotanlou</p>
+          <p>Digital Signal Processing 156, 104802, 2024</p>
+        </div>
+        <div class="get">
+          <a href="https://arxiv.org/abs/2308.12902" target="_blank" rel="noopener">arXiv</a>
+          <button type="button" class="bib" aria-expanded="false" aria-controls="bib-2308-12902">BibTeX</button>
+          <button type="button" class="comic" aria-expanded="true">Hide comic</button>
+        </div>
+      </div>
+      <div class="cite" id="bib-2308-12902" hidden>
+        <button type="button" class="copy">Copy</button>
+        <pre>@article{shakibania2025cdan,
+  title = {{CDAN}: Convolutional dense attention-guided network for low-light image enhancement},
+  author = {Shakibania, Hossein and Raoufi, Sina and Khotanlou, Hassan},
+  journal = {Digital Signal Processing},
+  volume = {156},
+  pages = {104802},
+  year = {2025},
+  publisher = {Elsevier},
+  doi = {10.1016/j.dsp.2024.104802}
+}</pre>
+      </div>
+      <div class="story" role="group" aria-label="This paper as a comic">
+        <div class="pane" style="--w:polygon(0% 0%,32.5% 0%,25.5% 100%,0% 100%);--t:polygon(0% 0%,100% 0%,100% 27%,0% 32%);--wi:0% 67.5% 0% 0%;--ti:0% 0% 68% 0%"><div><img src="images/story/dark.webp" alt="A sports hall that is almost black" loading="lazy"><b class="q">?</b></div></div>
+        <div class="pane mid" style="--w:polygon(34% 0%,68.2% 0%,75.2% 100%,27% 100%);--t:polygon(0% 33.7%,100% 28.7%,100% 71.8%,0% 66.8%);--wi:0% 24.8% 0% 27%;--ti:28.7% 0% 28.2% 0%"><div><svg class="method" viewBox="0 0 610 300" role="img" aria-label="A dark photo goes through an encoder, attention and a decoder, and comes out bright"><path d="M184 38C220 2 390 2 426 38M414 22l13 17-21 1" fill="none" stroke="#111" stroke-width="5" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/><image href="images/story/dark.webp" x="3" y="46" width="104" height="72" preserveAspectRatio="xMidYMid slice"/><path d="M3 46h104v72H3z" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M112 82h16M121 74l8 8-8 8" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><path d="M136 30 246 58V106L136 134z" fill="#2f86e6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="189" y="91" font-size="27" fill="#fff">Encoder</text><path d="M474 30 364 58V106L474 134z" fill="#35a853" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="421" y="91" font-size="27">Decoder</text><path d="M479 82h16M488 74l8 8-8 8" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><image href="images/story/lit.webp" x="503" y="46" width="104" height="72" preserveAspectRatio="xMidYMid slice"/><path d="M503 46h104v72H503z" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="369,82 353,90 360,103 340,104 337,118 318,112 305,124 292,112 273,118 270,104 250,103 257,90 241,82 257,74 250,61 270,60 273,46 292,52 305,40 318,52 337,46 340,60 360,61 353,74" fill="#d81f25" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="305" y="91" font-size="23" fill="#fff">Attention</text><g transform="translate(-140 74) scale(.49)"><path d="M984 360 976 436 954 452H1003L1010 372 1022 452H1070L1046 436 1042 360Z" fill="#1763c6" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M980 246 916 142" stroke="#111" stroke-width="36" stroke-linecap="round"/><path d="M980 246 916 142" stroke="#1763c6" stroke-width="26" stroke-linecap="round"/>
+<circle cx="914" cy="138" r="17" fill="#ffd31a" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M966 236Q1010 206 1054 236C1066 292 1094 342 1160 374 1128 388 1108 378 1088 396 1062 386 1046 406 1020 394 1000 406 984 396 960 402 956 340 956 290 966 236Z" fill="#e8292f" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1040 244C1050 310 1072 356 1106 382M990 330C988 356 986 376 984 392M1024 340C1030 362 1038 380 1046 392" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1008 276Q992 264 974 272V304Q992 298 1008 308 1024 298 1042 304V272Q1024 264 1008 276ZV308" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M1010 146c24 0 33 18 31 40-2 24-13 38-31 38s-29-14-31-38c-2-22 7-40 31-40z" fill="#111"/><path d="M1024 158q10 10 8 28" fill="none" stroke="#2f86e6" stroke-width="5" stroke-linecap="round"/>
+</g></svg></div></div>
+        <div class="pane" style="--w:polygon(69.7% 0%,100% 0%,100% 100%,76.7% 100%);--t:polygon(0% 68.5%,100% 73.5%,100% 100%,0% 100%);--wi:0% 0% 0% 69.7%;--ti:68.5% 0% 0% 0%"><div><img src="images/story/lit.webp" alt="The same sports hall, now bright and colourful" loading="lazy"></div></div>
+        <svg class="wide-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 32.5,0 25.5,100 0,100"/><polygon points="34,0 68.2,0 75.2,100 27,100"/><polygon points="69.7,0 100,0 100,100 76.7,100"/></svg>
+        <svg class="tall-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 100,0 100,27 0,32"/><polygon points="0,33.7 100,28.7 100,71.8 0,66.8"/><polygon points="0,68.5 100,73.5 100,100 0,100"/></svg>
+        <svg class="shout" viewBox="0 0 520 150" role="img" aria-label="CDAN!"><text x="260" y="112" font-size="128">CDAN!</text></svg>
+        <p class="first">Dark photos lose their clarity, colours and details.</p>
+        <p class="how">An autoencoder with attention turns dark photos bright.</p>
+        <p class="last">Brightness, colours and textures are back!</p>
+      </div>
+    </li>
+    <li>
+      <div class="facts">
+        <div>
+          <h3>Dual Branch Deep Learning Network for Detection and Stage Grading of Diabetic Retinopathy</h3>
+          <p>Hossein Shakibania, <strong>Sina Raoufi</strong>, Behnam Pourafkham, Hassan Khotanlou, Muharram Mansoorizadeh</p>
+          <p>Biomedical Signal Processing and Control 93, 106168, 2024</p>
+        </div>
+        <div class="get">
+          <a href="https://arxiv.org/abs/2308.09945" target="_blank" rel="noopener">arXiv</a>
+          <button type="button" class="bib" aria-expanded="false" aria-controls="bib-2308-09945">BibTeX</button>
+          <button type="button" class="comic" aria-expanded="true">Hide comic</button>
+        </div>
+      </div>
+      <div class="cite" id="bib-2308-09945" hidden>
+        <button type="button" class="copy">Copy</button>
+        <pre>@article{shakibania2024dual,
+  title = {Dual branch deep learning network for detection and stage grading of diabetic retinopathy},
+  author = {Shakibania, Hossein and Raoufi, Sina and Pourafkham, Behnam and Khotanlou, Hassan and Mansoorizadeh, Muharram},
+  journal = {Biomedical Signal Processing and Control},
+  volume = {93},
+  pages = {106168},
+  year = {2024},
+  publisher = {Elsevier},
+  doi = {10.1016/j.bspc.2024.106168}
+}</pre>
+      </div>
+      <div class="story" role="group" aria-label="This paper as a comic">
+        <div class="pane" style="--w:polygon(0% 0%,32.5% 0%,25.5% 100%,0% 100%);--t:polygon(0% 0%,100% 0%,100% 27%,0% 32%);--wi:0% 67.5% 0% 0%;--ti:0% 0% 68% 0%"><div><img src="images/story/blindness.svg" alt="An eye slowly disappearing into darkness" loading="lazy"></div></div>
+        <div class="pane mid" style="--w:polygon(34% 0%,68.2% 0%,75.2% 100%,27% 100%);--t:polygon(0% 33.7%,100% 28.7%,100% 71.8%,0% 66.8%);--wi:0% 24.8% 0% 27%;--ti:28.7% 0% 28.2% 0%"><div><img src="images/story/two-models.svg" alt="Two heroes holding up the same eye photo" loading="lazy"></div></div>
+        <div class="pane" style="--w:polygon(69.7% 0%,100% 0%,100% 100%,76.7% 100%);--t:polygon(0% 68.5%,100% 73.5%,100% 100%,0% 100%);--wi:0% 0% 0% 69.7%;--ti:68.5% 0% 0% 0%"><div><svg class="gauge" viewBox="0 0 430 322" role="img" aria-label="A gauge from 0 to 4 pointing at stage 3, severe, for a photo of the back of an eye"><defs><clipPath id="disc"><circle cx="215" cy="212" r="90"/></clipPath></defs><path d="M23 212A192 192 0 0 1 60 99L111 137A128 128 0 0 0 87 212Z" fill="#35a853" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="63" y="177" font-size="36">0</text><path d="M60 99A192 192 0 0 1 156 29L175 90A128 128 0 0 0 111 137Z" fill="#a8cf45" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="121" y="97" font-size="36">1</text><path d="M156 29A192 192 0 0 1 274 29L255 90A128 128 0 0 0 175 90Z" fill="#ffd31a" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="215" y="66" font-size="36">2</text><path d="M279 16A206 206 0 0 1 382 91L319 137A128 128 0 0 0 255 90Z" fill="#ff9d1c" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="313" y="91" font-size="46">3</text><path d="M370 99A192 192 0 0 1 407 212L343 212A128 128 0 0 0 319 137Z" fill="#e8292f" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="367" y="177" font-size="36">4</text><path d="M288 112L247 130L283 157Z" fill="#111"/><image href="images/story/eye-severe.webp" x="85" y="119" width="260" height="186" preserveAspectRatio="xMidYMid slice" clip-path="url(#disc)"/><circle cx="215" cy="212" r="90" fill="none" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><polygon points="365,272 330,279 350,291 307,292 309,306 266,301 248,315 215,304 182,315 164,301 121,306 123,292 80,291 100,279 65,272 100,265 80,253 123,252 121,238 164,243 182,229 215,240 248,229 266,243 309,238 307,252 350,253 330,265" fill="#d81f25" stroke="#111" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><text x="215" y="286" font-size="38" fill="#fff">Stage 3: Severe</text></svg></div></div>
+        <svg class="wide-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 32.5,0 25.5,100 0,100"/><polygon points="34,0 68.2,0 75.2,100 27,100"/><polygon points="69.7,0 100,0 100,100 76.7,100"/></svg>
+        <svg class="tall-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,0 100,0 100,27 0,32"/><polygon points="0,33.7 100,28.7 100,71.8 0,66.8"/><polygon points="0,68.5 100,73.5 100,100 0,100"/></svg>
+        <svg class="shout" viewBox="0 0 520 150" role="img" aria-label="Dual Branch!"><text x="260" y="112" font-size="90">Dual Branch!</text></svg>
+        <p class="first">Diabetes can damage the eye and lead to blindness!!!</p>
+        <p class="how">Two AI models study one eye photo and combine what they find.</p>
+        <p class="last">It finds the disease and grades its stage!</p>
+      </div>
+    </li>
+  </ol>
+</section>
+</main>
+
+<footer class="end panel" id="contact">
+  <span>Please feel free to reach out</span>
+  <a href="https://www.linkedin.com/in/sinaraoufi/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+  <b>To be continued...</b>
+</footer>
+
+</div>
+<script>
+const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
+const show = open => { nav.classList.toggle('open', open); menu.setAttribute('aria-expanded', open); };
+menu.addEventListener('click', () => show(!nav.classList.contains('open')));
+nav.addEventListener('click', () => show(false));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') show(false); });
+
+const root = document.documentElement, toggle = document.querySelector('.theme');
+toggle.setAttribute('aria-pressed', root.dataset.theme === 'dark');
+toggle.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  toggle.setAttribute('aria-pressed', root.dataset.theme === 'dark');
+  try { localStorage.setItem('theme', root.dataset.theme); } catch {}
+});
+
+// Introduction: the bubble pops out, then the words appear one by one.
+const intro = document.querySelector('.bubble');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const texts = document.createTreeWalker(intro.querySelector('p'), NodeFilter.SHOW_TEXT), nodes = [];
+  while (texts.nextNode()) nodes.push(texts.currentNode);
+  let count = 0;
+  for (const node of nodes) {
+    const mark = node.parentElement.closest('mark');
+    if (mark) mark.style.setProperty('--i', count);
+    node.replaceWith(...node.textContent.match(/\S+\s*|\s+/g).map(word => {
+      const span = document.createElement('span');
+      span.textContent = word;
+      span.style.setProperty('--i', count++);
+      return span;
+    }));
+  }
+  intro.classList.add('speak');
+}
+
+// Show the four latest news items; the button opens the rest.
+const news = document.getElementById('news-list'), more = document.querySelector('.more');
+if (news.children.length > 4) {
+  news.classList.add('short');
+  more.hidden = false;
+  more.addEventListener('click', () => {
+    const short = news.classList.toggle('short');
+    more.setAttribute('aria-expanded', !short);
+    more.textContent = short ? 'Show more' : 'Show less';
+  });
+}
+
+document.querySelectorAll('.bib').forEach(b => b.addEventListener('click', () => {
+  const box = document.getElementById(b.getAttribute('aria-controls'));
+  box.hidden = !box.hidden;
+  b.setAttribute('aria-expanded', !box.hidden);
+}));
+document.querySelectorAll('.comic').forEach((b, i) => {
+  const story = b.closest('li').querySelector('.story');
+  const open = on => {
+    story.hidden = !on;
+    b.setAttribute('aria-expanded', on);
+    b.textContent = on ? 'Hide comic' : 'Comic';
+  };
+  open(i === 0);
+  b.addEventListener('click', () => open(story.hidden));
+});
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+  const pre = b.nextElementSibling;
+  try {
+    await navigator.clipboard.writeText(pre.textContent);
+    b.textContent = 'Copied';
+    setTimeout(() => b.textContent = 'Copy', 1500);
+  } catch {
+    getSelection().selectAllChildren(pre);
+  }
+}));
+</script>
+</body>
+</html>
